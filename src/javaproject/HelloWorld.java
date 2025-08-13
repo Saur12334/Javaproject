@@ -1,0 +1,12 @@
+// Write a simple java program.
+
+package javaproject;
+
+public class HelloWorld {
+	
+	public static void main(String[] args) {
+		
+		System.out.println ("HelloWorld");
+	}
+
+}
